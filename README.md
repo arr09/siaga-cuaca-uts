@@ -4,19 +4,6 @@ Aplikasi perangkat bergerak berbasis **Android (Flutter)** yang dirancang untuk 
 
 Proyek ini disusun untuk memenuhi **Ujian Tengah Semester (Project-Based Test)** Mata Kuliah **Pemrograman Bergerak (IF701 / IF704)** — Program Studi Informatika PJJ S1, **Universitas Siber Asia** (Semester Ganjil Tahun Ajaran 2026/2027).
 
----
-
-## Anggota Kelompok & Pembagian Peran
-
-| No | Nama Mahasiswa | NIM | Peran | Tanggung Jawab Utama |
-| :-: | :--- | :--- | :--- | :--- |
-| 1 | *(Isi Nama)* | *(Isi NIM)* | Project Manager & API Engineer | Arsitektur aplikasi, integrasi Open-Meteo Weather API, dan penanganan *error* jaringan. |
-| 2 | *(Isi Nama)* | *(Isi NIM)* | UI/UX Designer & Local Storage | Desain antarmuka Material 3, *wireframe*, dan implementasi database lokal SQLite (*offline-first*). |
-| 3 | *(Isi Nama)* | *(Isi NIM)* | AI & Security Engineer | Perancangan *system prompt* Gemini AI, *guardrail* keamanan, dan kepatuhan UU PDP. |
-| 4 | *(Isi Nama)* | *(Isi NIM)* | QA Tester & Dokumentasi | Pengujian fungsional *online/offline*, uji usabilitas 5 responden, penyusunan laporan, dan video demo. |
-
----
-
 ## Fitur Utama
 
 1. **Pantauan Cuaca Real-Time & Indikator Risiko Banjir:**
